@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            *{
+                margin:0px;
+                padding:0px;
+            }
+            header{
+                height:12vh;
+                background-color: blue;
+                color:white;
+                text-align: center;
+            }
+            main{
+                display:flex;
+                flex-direction: row;
+                justify-content: center;
+                align-items: center;
+            }
+        </style>
+
+    </head>
+    <body>
+        <header>
+            <h1>student appication</h1>
+        </header>
+        <main>
+            <div>
+                <form action="" method="post">
+                    {% csrf_token %}
+                    <label for="">
+                        std no
+                        <input type="text" name="sno">
+                    </label><br><br>
+                    <label for="">
+                        std name
+                        <input type="text" name="sname">
+                    </label><br><br>
+                    <label  for="">
+                        std marks
+                        <input type="text" name="smarks">
+                    </label><br><br>
+                    <input type="submit" value="insert">
+                </form>
+
+
+                
+            </div>
+        </main>
+    </body>
+</html>
